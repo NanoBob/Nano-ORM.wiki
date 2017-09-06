@@ -5,13 +5,13 @@ General lua OOP concepts and explanation can be found at [lua.org](https://www.l
 ## library functions
 The class library included in the repo adds some functions for easily doing stuff like class inheritance, and constructor methods.
 
-`getClassFromName(name)`
+#### `getClassFromName(name)`
 Allows you to get a class from it's name, the classname is specified by either calling registerClass, with a manually created class, otherwise when calling inherit() the name is automaticly set as well.
 
-`registerClass(class,name)`
+#### `registerClass(class,name)`
 Registers a class with it's name to later be retrieved by calling `getClassFromName(name)`
 
-`inherit(baseClass,name)`
+#### `inherit(baseClass,name)`
 Returns a new class, as a sub class of the baseClass, a detailed explanation of inheritance can be found at [lua.org](https://www.lua.org/pil/16.2.html)
 
 
@@ -54,10 +54,10 @@ The object class does not have a super class. All classes (apart from itself) ar
 
 ## Methods
 
-`onInherit(newClass)`
+#### `onInherit(newClass)`
 The onInherit method is called when the inherit() method is called to create a new sub class of a class. You can use this to modify the new class itself.
 
-`new(...)`
+#### `new(...)`
 The new method creates a new instance of the class, and passes any variables you pass to the new method to the class' constructor method. A different alias for this is calling the class directly.
 ```lua
 Player = inherit(Object,"Player")
@@ -67,5 +67,5 @@ player:new()
 Player()
 ```
 
-`destroy()`
+#### `destroy()`
 The destroy method destroys an existing instance of a class, and calls the class' destructor

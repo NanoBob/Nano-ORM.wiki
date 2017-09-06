@@ -1,4 +1,4 @@
-# DbClass
+# [DbClass](https://github.com/NanoBob/Nano-ORM/blob/master/server/framework/classes/DbClass.lua)
 The DbClass is the base interface for a class which has to be stored in the database. This does mean that you should not create an instance of the class, as it is only meant to be inherited.
 
 ## super class

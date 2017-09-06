@@ -43,7 +43,7 @@ end
 function Player:constructor(element)
     addEventHandler("onPlayerWasted",element, self.onWasted.bind(self) )
 end
-`` 
+```
 
 The source code for the bind function can be found [here](https://github.com/NanoBob/Nano-ORM/blob/master/shared/framework/debugMetatables/function.lua)
 

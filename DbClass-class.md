@@ -89,7 +89,7 @@ The column names will be `r` `g` and `b`
 #### `foreign(key)`
 Wrapper function for creating a column for a relation with another table
 
-### The following methods are for creating a [selector](https://github.com/NanoBob/Nano-ORM/wiki/Selector)
+### The following methods are for creating a [selector](https://github.com/NanoBob/Nano-ORM/wiki/Selector-class)
 
 #### `createSelector`
 Interal class for creating a selector

@@ -12,7 +12,7 @@ The resulting query of the example would be:
 
 The resulting rows will then be used to create instances of the class the `select()` method was called on, in this example the `Player` class. And these would be returned to the callback function as table of the instances.
 
-##Methods
+## Methods
 
 `constructor( targetClass )`
 Creates a new instance of a selector for instances of the targetClass, prefered alias is 

@@ -14,11 +14,11 @@ The resulting rows will then be used to create instances of the class the `selec
 
 ## Methods
 
-`constructor( targetClass )`
+#### `constructor( targetClass )`
 Creates a new instance of a selector for instances of the targetClass, prefered alias is 
 ```lua TargetClass:select()```
 
-`where(...)`
+#### `where(...)`
 Adds a where clause to the selector, the ammount of arguments are variable, if two variables are passed then they are compared using the "=" comparator. Otherwise the second parameter would be the comparator
 Examples:
 ```lua
@@ -33,26 +33,26 @@ But the second syntax also allows for
 selector:where("x",">",4)
 ```
 
-`orWhere(...)`
+#### `orWhere(...)`
 Same as `where()` but will use an OR statement in the query instead.
 
-`orderBy(...)`
+#### `orderBy(...)`
 Adds an order by statement to the query, the first parameter is the key, and second should be `ASC` or `DESC`
 
-`limit(limit)`
+#### `limit(limit)`
 Limits the ammount of instances in the result to the limit parameter
 
-`generateQuery()`
+#### `generateQuery()`
 Internal function to generate the mysql query
 
-`get(callback)`
+#### `get(callback)`
 Returns the instances of the class to the callback in a table
 
-`first(callback)`
+#### `first(callback)`
 Returns a single instance of the class to the callback
 
-`handleFirst(callback,data)`
+#### `handleFirst(callback,data)`
 Internal function to handle the result of a first call, do not call manually.
 
-`handleGet(callback,data)`
+#### `handleGet(callback,data)`
 Internal function to handle the result of a get call, do not call manually

@@ -45,7 +45,9 @@ function Player:constructor(element)
 end
 `` 
 
-# Object class
+The source code for the bind function can be found [here](https://github.com/NanoBob/Nano-ORM/blob/master/shared/framework/debugMetatables/function.lua)
+
+# [Object](https://github.com/NanoBob/Nano-ORM/blob/master/shared/framework/classes/Object.lua) class
 
 The object class does not have a super class. All classes (apart from itself) are sub classes of object.
 

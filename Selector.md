@@ -1,4 +1,4 @@
-# Selector
+# [Selector](https://github.com/NanoBob/Nano-ORM/blob/master/server/framework/classes/Selector.lua)
 
 A selector is a class which builds a query to get instances of a class.
 

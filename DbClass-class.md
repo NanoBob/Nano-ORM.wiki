@@ -26,7 +26,7 @@ Vehicle:new(model,x,y,z) -- this will call the newConstructor method with the mo
 ```
 
 #### `dataConstrcutor ( bool success )`
-The dataConstructor method is called after you create a new instance of a class through a [selector](https://github.com/NanoBob/Nano-ORM/wiki/Selector) the success parameter specifies if the instance was not found in the database for whatever reason.
+The dataConstructor method is called after you create a new instance of a class through a [selector](https://github.com/NanoBob/Nano-ORM/wiki/Selector-class) the success parameter specifies if the instance was not found in the database for whatever reason.
 
 #### `setupDatabase ( bool override)`
 The setupDatabase method creates the database table, and the columns if they do not yet exist. This is automatically called when the first instance of the class is created. If you wish to call it manually afterwards pass `true` to the `override` parameter.

@@ -12,6 +12,7 @@ Database is a sub class of the [Singleton ](https://github.com/NanoBob/Nano-ORM/
 
 #### `authenticate(targetClass,authenticationKey,password,callback)`
 The `authenticate` method is the only method ever required to be called. The parameters are as follows:
+
 `targetClass` : The target class is the class of which you want to authenticate an instance.
 
 `authenticationKey` : The authenticationKey is the value of the authenticationkey, for more details check the [Authenticatable](https://github.com/NanoBob/Nano-ORM/wiki/Authenticatable-class) class' documentation

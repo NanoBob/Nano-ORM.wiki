@@ -51,7 +51,7 @@ Internal function to handle the result of a first call, do not call manually.
 #### `handleGet(callback,data)`
 Internal function to handle the result of a get call, do not call manually
 
-### Example:
+## Example:
 ```lua
 Player:select():where("name",getPlayerName(playerElement)):get(callback)
 ```

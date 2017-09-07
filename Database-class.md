@@ -1,6 +1,8 @@
 # [Database](https://github.com/NanoBob/Nano-ORM/blob/master/server/framework/classes/Database.lua)
 
-The database class is a subclass of the [Singleton](https://github.com/NanoBob/Nano-ORM/wiki/Singleton-class) class, meaning creating a new instance of it will always return the same instance.
+## super class
+
+Database is a sub class of the [Singleton ](https://github.com/NanoBob/Nano-ORM/wiki/Database-class) class,meaning creating a new instance of it will always return the same instance.
 
 The database class is your gateway to the database. Database credentials are stored in the [database's config file](https://github.com/NanoBob/Nano-ORM/wiki/Database-config)
 

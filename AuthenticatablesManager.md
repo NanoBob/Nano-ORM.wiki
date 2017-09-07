@@ -27,5 +27,7 @@ end)
 ```
 
 If there is no account by that name, the parameters the callback is called with are `false,false`
+
 If there is an account by that name, but the password is incorrect, the parameters the callback is called with are `false,instance`
+
 If there is an account by that name and the password is correct, the parameters the callback is called with are `true,instance`

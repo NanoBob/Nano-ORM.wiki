@@ -70,3 +70,5 @@ function Player:linkElement()
 	spawnPlayer(self.element,self.x or 0,self.y or 0,self.z or 3,self.rz or 0,self.model or 7)
 end
 ```
+
+An example of the usage of this class can be found in the [AuthenticatablesManager wiki page](https://github.com/NanoBob/Nano-ORM/wiki/AuthenticatablesManager)

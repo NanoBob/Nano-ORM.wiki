@@ -2,6 +2,10 @@
 
 The singleton class is the base class for any class that would only have one instance on your server. For example managers. Because of this the Singleton class has a slightly different `new()` and `destroy()` method.
 
+## super class
+
+Singleton is a sub class of the [Object](https://github.com/NanoBob/Nano-ORM/wiki/Object-class) class
+
 ## Methods
 
 #### `new()`

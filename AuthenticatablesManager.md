@@ -1,1 +1,31 @@
-# AuthenticatablesManager
+# [AuthenticatablesManager](https://github.com/NanoBob/Nano-ORM/blob/master/server/framework/managers/AuthenticatablesManager.lua)
+
+The AuthenticatablesManager class is the easy way to authenticate an instance of a class without creating it yet, think for example of a login script.
+
+If you use sub classes of the DbClass you won't need to use the database class yourself, but it's always available in case you do want to do stuff manually.
+
+## super class
+
+Database is a sub class of the [Singleton ](https://github.com/NanoBob/Nano-ORM/wiki/Database-class) class,meaning creating a new instance of it will always return the same instance.
+
+## Methods
+
+#### `authenticate(targetClass,authenticationKey,password,callback)`
+The `authenticate` method is the only method ever required to be called. The parameters are as follows:
+`targetClass` : The target class is the class of which you want to authenticate an instance.
+`authenticationKey` : The authenticationKey is the value of the authenticationkey, for more details check the [Authenticatable](https://github.com/NanoBob/Nano-ORM/wiki/Authenticatable-class) class' documentation
+`password` : The password to authenticate with
+`callback` : The function to call with the result, the function is called with 2 parameters, the first being wether or not the credentials matched, and the second is the instance that was found with the authenticationkey
+
+## Example:
+
+```lua
+AuthenticatablesManager:authenticate(Player,"SAES>NanoBob","test123",function(success,instance)
+	outputDebugString("Authenticated: " .. tostring(success))
+	outputDebugString("Instance: " .. (instance and tostring(instance.name) or "None")  )
+end)
+```
+
+If there is no account by that name, the parameters the callback is called with are `false,false`
+If there is an account by that name, but the password is incorrect, the parameters the callback is called with are `false,instance`
+If there is an account by that name and the password is correct, the parameters the callback is called with are `true,instance`

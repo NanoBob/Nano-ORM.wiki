@@ -28,6 +28,8 @@ end)
 
 If there is no account by that name, the parameters the callback is called with are `false,false`
 
-If there is an account by that name, but the password is incorrect, the parameters the callback is called with are `false,instance`
+If there is an account by that name, but the password is incorrect, the parameters the callback is called with are `false,instance`.
 
 If there is an account by that name and the password is correct, the parameters the callback is called with are `true,instance`
+
+If you use this for a login system, you could check if the the instance value is set to inform the user of wether the password was incorrect. Or the account didn't exist. You should however not do this and only report to the user that the combination was incorrect, **OR** the account didn't exist, for safety reasons.

@@ -4,7 +4,7 @@ Running the .py file by double clicking it walks through your directories and ad
 
 In order to have your script files be added as a proper script type (client, server, or shared) place them in the respective folders. Files are added in alphabetical order, this should be no issue as your scripts should start from the main.lua file, on resource start. However inheriting a class is affected by the order of scripts in the meta.xml, for this reason a sub class should be placed in a directory by the name of the class it inherits from.
 
-Here is an example of file structure:
+Here is an example of such file structure:
 ```
 /server/classes/organization.lua
 

@@ -18,7 +18,7 @@ Returns a new class, as a sub class of the baseClass, a detailed explanation of 
 ## function binding
 
 Because of the way lua works using methods of a class can be strange in event handlers and timers, this is where function binding comes in.
-Basicly calling a function on an object in lua is the same as passing the self instance as the first parameter.
+Calling a function on an instance of a class in lua is the same as passing the self instance as the first parameter.
 ```lua
 Player = inherit(Object,"Player")
 
@@ -35,13 +35,14 @@ function Player:constructor(element)
     addEventHandler("onPlayerWasted",element,function(...) self:onWasted(...) end)
 end
 
-function Player:onWasted(ammo,killer,weapon,bodypart)
-    -- do stuff
-end
-
 -- if you were using function binding:
 function Player:constructor(element)
     addEventHandler("onPlayerWasted",element, self.onWasted.bind(self) )
+end
+
+
+function Player:onWasted(ammo,killer,weapon,bodypart)
+    -- do stuff
 end
 ```
 

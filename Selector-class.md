@@ -2,6 +2,10 @@
 
 A selector is a class which builds a query to get instances of a class.
 
+## super class
+
+Selector is a sub class of the [Object](https://github.com/NanoBob/Nano-ORM/wiki/Object-class) class
+
 ### Example:
 ```lua
 Player:select():where("name",getPlayerName(playerElement)):get(callback)

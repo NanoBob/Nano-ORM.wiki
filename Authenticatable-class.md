@@ -43,7 +43,6 @@ function Player:dataConstructor(success)
 	if success then
 		self:linkElement()
 	else
-		outputServerLog("NO PLAYER MEN")
 		self:destroy()
 	end
 end
@@ -65,6 +64,9 @@ end
 
 function Player:linkElement()
 	self.element = getPlayerFromName(self.name)
+	if not self.element then
+		return
+	end
 	setCameraTarget(self.element,self.element)
 	fadeCamera(self.element,true)
 	spawnPlayer(self.element,self.x or 0,self.y or 0,self.z or 3,self.rz or 0,self.model or 7)

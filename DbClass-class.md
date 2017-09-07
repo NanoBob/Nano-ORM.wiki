@@ -3,7 +3,7 @@ The DbClass is the base interface for a class which has to be stored in the data
 
 ## super class
 
-DbClass is a sub class of the Object class
+DbClass is a sub class of the [Object](https://github.com/NanoBob/Nano-ORM/wiki/Object-class) class
 
 ## Fields
 The following static fields can be set on the subclasses 

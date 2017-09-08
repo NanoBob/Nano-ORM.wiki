@@ -6,7 +6,7 @@ If you use sub classes of the DbClass you won't need to use the database class y
 
 ## super class
 
-Database is a sub class of the [Singleton](https://github.com/NanoBob/Nano-ORM/wiki/Singleton-class) class,meaning creating a new instance of it will always return the same instance.
+AuthenticatablesManager is a sub class of the [Singleton](https://github.com/NanoBob/Nano-ORM/wiki/Singleton-class) class,meaning creating a new instance of it will always return the same instance.
 
 ## Methods
 

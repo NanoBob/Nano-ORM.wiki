@@ -38,7 +38,7 @@ The getDatabase method returns the database used by the framework
 The delete deletes the instance from the database, and destroys the instance.
 
 #### `requestData ()`
-The requestData method attempts to load data from the database, this function is used internally and shouldn't be called.
+The requestData method attempts to load data from the database, you can call this function to refresh the data from the database and apply it to the instance.
 
 #### `loadVariable (key, value)`
 The loadVariable method loads a variable from the database, this function is used internally and shouldn't be called.

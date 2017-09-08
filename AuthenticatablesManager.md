@@ -24,13 +24,25 @@ The `authenticate` method is the only method ever required to be called. The par
 ## Example:
 
 ```lua
+PlayerManager = inherit(Singleton,"PlayerManager")
+
+function PlayerManager:constructor()
+	addCommandHandler("_register",self.register.bind(self))
+	addCommandHandler("_login",self.login.bind(self))
+end
+
 function PlayerManager:login(source,_,username,password)
 	AuthenticatablesManager:authenticate(Player,username,password,self.handleLogin.bind(self,source))
 end
 
 function PlayerManager:handleLogin(player,authenticated,instance)
 	if authenticated then
+		-- user entered valid credentials
 		instance:linkElement(player)
+	elseif instance then
+		-- user entered wrong password, but account exists
+	else
+		-- user entered wrong username
 	end
 end
 ```

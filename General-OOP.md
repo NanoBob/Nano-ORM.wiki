@@ -56,3 +56,25 @@ function doStuff(boundParameter,regularParameters)
 end
 addEventHandler("onPlayerJoin",getRootElement(),bind(doStuff,"X")
 ```
+This can be usefull if you want to pass more arguments to your callback functions than the framework would otherwise pass to it, for example:
+```lua
+function PlayerManager:constructor()
+	addCommandHandler("_login",self.login.bind(self))
+end
+
+function PlayerManager:login(source,_,username,password)
+	-- we bind the self.handleLogin function not only to the self variable, but also add the command source
+	AuthenticatablesManager:authenticate(Player,username,password,self.handleLogin.bind(self,source))
+end
+
+function PlayerManager:handleLogin(player,authenticated,instance)
+	-- Normally only the authenticated and instance parameters would be passed, any bound values are added before those
+	-- the first parameter is the original command source from the login() function.
+
+	if authenticated then
+		instance:linkElement(player)
+	elseif instance then
+		instance:destroy()
+	end
+end
+```

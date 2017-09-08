@@ -13,12 +13,9 @@ AuthenticatablesManager is a sub class of the [Singleton](https://github.com/Nan
 #### `authenticate(targetClass,authenticationKey,password,callback)`
 The `authenticate` method is the only method ever required to be called. The parameters are as follows:
 
-`targetClass` : The target class is the class of which you want to authenticate an instance.
-
-`authenticationKey` : The authenticationKey is the value of the authenticationkey, for more details check the [Authenticatable](https://github.com/NanoBob/Nano-ORM/wiki/Authenticatable-class) class' documentation
-
-`password` : The password to authenticate with
-
+`targetClass` : The target class is the class of which you want to authenticate an instance.  
+`authenticationKey` : The authenticationKey is the value of the authenticationkey, for more details check the [Authenticatable](https://github.com/NanoBob/Nano-ORM/wiki/Authenticatable-class) class' documentation  
+`password` : The password to authenticate with  
 `callback` : The function to call with the result, the function is called with 2 parameters, the first being wether or not the credentials matched, and the second is the instance that was found with the authenticationkey
 
 ## Example:

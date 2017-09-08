@@ -110,3 +110,39 @@ Creates a selector which calls the callback with a table of all instances of tar
 
 #### `belongsTo(callback, key, targetClass)`
 Creates a selector which calls the callback with a table of all instances of targetClass where the "local" instance references the target instance by id.
+
+
+## Resource stopping and DbClasses
+When the resource is stopped, any instance of DbClass will automaticly be destroyed, thus the `destructor()` method will be called. It is recommended you save the instance at this point.
+```lua
+Player = inherit(Authenticatable,"Player")
+Player:setAuthenticationkey("username")
+
+Player.tableName = "player"
+
+Player:string("username")
+Player:string("name")
+Player:int("model")
+Player:position()
+Player:rotation()
+
+function Player:newConstructor(username,password,element)
+	self.username = username
+	self:setPassword(password)
+	self:linkElement(element)
+	self:save()
+end
+
+function Player:destructor()
+	if not isElement(self.element) then
+		return
+	end
+	self.name = getPlayerName(self.element)
+	self.x, self.y, self.z = getElementPosition(self.element)
+	self.rx, self.ry, self.rz = getElementRotation(self.element)
+	self.model = getElementModel(self.element)
+	self:save()
+end
+```
+This would also mean called `instance:destroy()` would save the instance as well to the database.
+

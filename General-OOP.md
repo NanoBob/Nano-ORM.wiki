@@ -15,7 +15,7 @@ Registers a class with it's name to later be retrieved by calling `getClassFromN
 Returns a new class, as a sub class of the baseClass, a detailed explanation of inheritance can be found at [lua.org](https://www.lua.org/pil/16.2.html)
 
 
-## function binding
+## Function binding
 
 Because of the way lua works using methods of a class can be strange in event handlers and timers, this is where function binding comes in.
 Calling a function on an instance of a class in lua is the same as passing the self instance as the first parameter.
@@ -48,3 +48,11 @@ end
 
 The source code for the bind function can be found [here](https://github.com/NanoBob/Nano-ORM/blob/master/shared/framework/debugMetatables/function.lua)
 
+## More uses for the bind() function
+Whilst the bind function is perfect for binding a function to an instance, you can also use it to create a function, which calls a function and adds parameters to it. For example you could create an even handler, and in the function the event handler calls add a couple extra parameters.
+```lua
+function doStuff(boundParameter,regularParameters)
+    outputChatBox(boundParameter) -- outputs 'x'
+end
+addEventHandler("onPlayerJoin",getRootElement(),bind(doStuff,"X")
+```

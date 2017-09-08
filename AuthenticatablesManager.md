@@ -27,7 +27,6 @@ The `authenticate` method is the only method ever required to be called. The par
 PlayerManager = inherit(Singleton,"PlayerManager")
 
 function PlayerManager:constructor()
-	addCommandHandler("_register",self.register.bind(self))
 	addCommandHandler("_login",self.login.bind(self))
 end
 

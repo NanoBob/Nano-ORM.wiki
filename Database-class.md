@@ -46,10 +46,6 @@ Player:int("model")
 Player:position()
 Player:rotation()
 
-function Player:dataConstructor(success)
-
-end
-
 function Player:newConstructor(username,password,element)
 	self.username = username
 	self:setPassword(password)

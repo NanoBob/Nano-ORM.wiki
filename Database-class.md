@@ -31,3 +31,40 @@ Very similar to the `exec(...)` method, however this does allow you to specify a
 
 #### `insertCallback(callback,queryHandle)`
 Internal function that handles the data returned by an insert query, and calls your callback.
+
+## Resource shutdown and DbClasses
+When the resource is stopped, any instance of DbClass will automaticly be destroyed, thus the `destructor()` method will be called. It is recommended you save the instance at this point.
+```lua
+Player = inherit(Authenticatable,"Player")
+Player:setAuthenticationkey("username")
+
+Player.tableName = "player"
+
+Player:string("username")
+Player:string("name")
+Player:int("model")
+Player:position()
+Player:rotation()
+
+function Player:dataConstructor(success)
+
+end
+
+function Player:newConstructor(username,password,element)
+	self.username = username
+	self:setPassword(password)
+	self:linkElement(element)
+end
+
+function Player:destructor()
+	if not isElement(self.element) then
+		return
+	end
+	self.name = getPlayerName(self.element)
+	self.x, self.y, self.z = getElementPosition(self.element)
+	self.rx, self.ry, self.rz = getElementRotation(self.element)
+	self.model = getElementModel(self.element)
+	self:save()
+end
+```
+This would also mean called `instance:destroy()` would save the instance as well to the database.

@@ -46,6 +46,7 @@ function PlayerManager:handleLogin(player,authenticated,instance)
 	end
 end
 ```
+(Source code for the Player class used in this example can be found [here](https://github.com/NanoBob/Nano-ORM/blob/e5c8e2600c75c383e6221a4e4cc208f9000c5984/server/resource/classes/Player.lua) )
 
 If there is no account by that name, the parameters the callback is called with are `false,false`
 

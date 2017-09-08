@@ -21,10 +21,10 @@ the `callback` parameter is a function which will be called with the result of t
 
 
 ##### `handlePasswordVerification(callback,verified)`
-This is the internal function used to handle the callback of the 
+This is the internal function used to handle the callback of the `authenticate` method
 
 ##### `setPassword(password)`
-Updates the password of the instance, this takes care of the hasing for you so you could pass it plaintext.
+Updates the password of the instance, this takes care of hashing, and salts the password for you.
 
 ## Example
 

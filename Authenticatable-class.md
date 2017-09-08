@@ -15,7 +15,7 @@ This sets the name of the database key to be used whilst authenticating. For exa
 
 ##### `authenticate(authenticationKey,password,callback)`
 This will attempt to authenticate the instance of the class, 
-the `authenticationKey` parameter is the value the field with the name of the authenticationKey should have, for example if the authenticationKey set by `setAuthenticationKey(key)` is `"username"` then this parameter could be `nanobob`.
+the `authenticationKey` parameter is the value the field with the name of the authenticationKey should have, for example if the authenticationKey set by `setAuthenticationKey(key)` is `"username"` then this parameter could be `"nanobob"`.
 
 the `password` parameter is the value the password is expected to be.
 

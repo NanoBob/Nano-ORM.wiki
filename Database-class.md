@@ -32,7 +32,7 @@ Very similar to the `exec(...)` method, however this does allow you to specify a
 #### `insertCallback(callback,queryHandle)`
 Internal function that handles the data returned by an insert query, and calls your callback.
 
-## Resource shutdown and DbClasses
+## Resource stopping and DbClasses
 When the resource is stopped, any instance of DbClass will automaticly be destroyed, thus the `destructor()` method will be called. It is recommended you save the instance at this point.
 ```lua
 Player = inherit(Authenticatable,"Player")

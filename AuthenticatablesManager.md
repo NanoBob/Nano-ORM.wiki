@@ -24,10 +24,15 @@ The `authenticate` method is the only method ever required to be called. The par
 ## Example:
 
 ```lua
-AuthenticatablesManager:authenticate(Player,"SAES>NanoBob","test123",function(success,instance)
-	outputDebugString("Authenticated: " .. tostring(success))
-	outputDebugString("Instance: " .. (instance and tostring(instance.name) or "None")  )
-end)
+function PlayerManager:login(source,_,username,password)
+	AuthenticatablesManager:authenticate(Player,username,password,self.handleLogin.bind(self,source))
+end
+
+function PlayerManager:handleLogin(player,authenticated,instance)
+	if authenticated then
+		instance:linkElement(player)
+	end
+end
 ```
 
 If there is no account by that name, the parameters the callback is called with are `false,false`

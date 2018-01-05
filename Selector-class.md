@@ -10,7 +10,7 @@ Selector is a sub class of the [Object](https://github.com/NanoBob/Nano-ORM/wiki
 
 #### `constructor( targetClass )`
 Creates a new instance of a selector for instances of the targetClass, prefered alias is 
-```lua TargetClass:select()```
+```TargetClass:select()```
 
 #### `where(...)`
 Adds a where clause to the selector, the ammount of arguments are variable, if two variables are passed then they are compared using the "=" comparator. Otherwise the second parameter would be the comparator

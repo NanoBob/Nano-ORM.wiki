@@ -8,6 +8,8 @@ Selector is a sub class of the [Object](https://github.com/NanoBob/Nano-ORM/wiki
 
 ## Methods
 
+Any method on a selector which modifies the query will return the selector, so they can be chained.
+
 #### `constructor( targetClass )`
 Creates a new instance of a selector for instances of the targetClass, prefered alias is 
 ```lua

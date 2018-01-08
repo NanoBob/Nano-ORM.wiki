@@ -24,11 +24,19 @@ For example:
 </config>
 ```
 The `author`, `version`, and `type` nodes will go into the `info` node in the `meta.xml`.
+
 `min_mta_version` & `oop` are put in the root of the meta.
+
 `folders` is a container for all folders of scripts that you want to include in your meta.
+
 Any child of the `folders` node should be of the type `folder`.
+
 A `folder` node has a `path`, which is the relative filepath to the directory which contains the scripts.
-A `folder` node also has a `type` attribute, which shows what kind of files are in the directory, this can be `file` or `script`. For script files you can also specify a `script-type` which can be `server`, `client` or `shared`.
+
+A `folder` node also has a `type` attribute, which shows what kind of files are in the directory, this can be `file` or 
+
+`script`. For script files you can also specify a `script-type` which can be `server`, `client` or `shared`.
+
 
 When you run the .exe it will generate the meta, and wait for a change in files, and then regenerate the meta. So run it once, and keep it running.
 

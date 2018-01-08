@@ -34,7 +34,7 @@ A `folder` node also has a `type` attribute, which shows what kind of files are 
 
 When you run the .exe it will generate the meta, and wait for a change in files, and then regenerate the meta. So run it once, and keep it running.
 
-In order to have your script files be added as a proper script type (client, server, or shared) place them in the respective folders. Files are added in alphabetical order, this should be no issue as your scripts should start from the main.lua file, on resource start. However inheriting a class is affected by the order of scripts in the meta.xml, for this reason a sub class should be placed in a directory by the name of the class it inherits from.
+Files are added in alphabetical order, this should be no issue as your scripts should start from the main.lua file, on resource start. However inheriting a class is affected by the order of scripts in the meta.xml, for this reason a sub class should be placed in a directory by the name of the class it inherits from.
 
 Here is an example of such file structure:
 ```

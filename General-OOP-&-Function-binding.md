@@ -54,7 +54,7 @@ Whilst the bind function is perfect for binding a function to an instance, you c
 function doStuff(boundParameter,regularParameters)
     outputChatBox(boundParameter) -- outputs 'x'
 end
-addEventHandler("onPlayerJoin",getRootElement(),doStuff.bind("X")
+addEventHandler("onPlayerJoin",getRootElement(),doStuff.bind("X"))
 ```
 This can be usefull if you want to pass more arguments to your callback functions than the framework would otherwise pass to it, for example:
 ```lua

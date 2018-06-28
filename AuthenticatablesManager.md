@@ -2,8 +2,6 @@
 
 The AuthenticatablesManager class is the easy way to authenticate an instance of a class without creating it yet, think for example of a login script.
 
-If you use sub classes of the DbClass you won't need to use the database class yourself, but it's always available in case you do want to do stuff manually.
-
 ## super class
 
 AuthenticatablesManager is a sub class of the [Singleton](https://github.com/NanoBob/Nano-ORM/wiki/Singleton-class) class,meaning creating a new instance of it will always return the same instance.

@@ -144,5 +144,5 @@ function Player:destructor()
 	self:save()
 end
 ```
-This would also mean called `instance:destroy()` would save the instance as well to the database.
+This would also mean calling `instance:destroy()` would save the instance as well to the database.
 
